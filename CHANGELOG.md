@@ -1,5 +1,9 @@
 # Historial · San Francisco · Radios censales 2022
 
+## 2026-12-13 · Mapa con D3 local
+
+La visualización usa D3 7.9.0 desde lib/. Se agregó una advertencia con reintento si falta la biblioteca y una URL absoluta para la imagen social.
+
 ## 2026-12-13 · Documentación de mantenimiento
 
 Base revisada en [4512617](https://github.com/gsagarraga/mapa-sanfrancisco/commit/45126178cdc4bb3c0cff16001b8ed05dbc5a2a4e). Se documentaron la estructura, las pruebas sugeridas y los pendientes. Esta entrada inicia el registro y no reconstruye versiones anteriores. Solo se modificó documentación.

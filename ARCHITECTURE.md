@@ -2,7 +2,7 @@
 
 ## Entrada y datos
 
-index.html es el resultado minificado de publicación. Integra datos e interfaz y carga D3 desde una red externa. og-image.png sirve como vista previa.
+index.html es el resultado minificado de publicación. Integra datos e interfaz y carga D3 desde lib/. og-image.png sirve como vista previa.
 
 ## Componentes y dependencias
 
@@ -11,5 +11,10 @@ index.html es el resultado minificado de publicación. Integra datos e interfaz 
 ## Verificación de extremo a extremo
 
 Seleccioná el mismo radio desde el mapa y el listado. Compará su código y valor, quitá la selección y verificá la navegación por teclado.
+
+
+## Pruebas de la actualización
+
+Al regenerar, conservá lib/d3-7.9.0.min.js y su licencia. Comprobá la vista por radio y el ranking sin conexión a CDNs. La copia pública no contiene los scripts de origen.
 
 [Volver al proyecto](README.md)
