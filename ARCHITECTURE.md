@@ -22,3 +22,7 @@ Al regenerar, conservá lib/d3-7.9.0.min.js y su licencia. Comprobá la vista po
 ## Navegación móvil
 
 El bloque de navegación al final del HTML usa pushState y popstate para cerrar una capa por vez mediante sus controles. Al cambiar esos controles, revisar los selectores de layers y probar el cierre manual y con Atrás.
+
+## Control de publicación
+
+Ejecutá `python3 tests/sitio.py` antes de integrar cambios. Verifica metadatos, dependencias locales, sintaxis JavaScript y los controles de datos disponibles. Si cambia la interfaz, renová `docs/vista.webp` desde la portada pública y revisá el teclado y el ancho móvil.

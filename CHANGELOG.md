@@ -1,5 +1,9 @@
 # Historial · San Francisco · Radios censales 2022
 
+## 2026-12-15 · Portada pública y controles
+
+Se mejoraron la carga inicial, el foco del teclado y los metadatos. Se agregaron una captura de la portada y pruebas locales.
+
 ## 2026-12-15 · Navegación móvil
 
 El botón Atrás permite cerrar las fichas, el selector, las capas y la información del mapa sin salir de la página.
