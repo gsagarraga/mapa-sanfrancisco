@@ -18,3 +18,7 @@ Seleccioná el mismo radio desde el mapa y el listado. Compará su código y val
 Al regenerar, conservá lib/d3-7.9.0.min.js y su licencia. Comprobá la vista por radio y el ranking sin conexión a CDNs. La copia pública no contiene los scripts de origen.
 
 [Volver al proyecto](README.md)
+
+## Navegación móvil
+
+El bloque de navegación al final del HTML usa pushState y popstate para cerrar una capa por vez mediante sus controles. Al cambiar esos controles, revisar los selectores de layers y probar el cierre manual y con Atrás.

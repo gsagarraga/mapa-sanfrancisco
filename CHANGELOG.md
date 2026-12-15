@@ -1,5 +1,9 @@
 # Historial · San Francisco · Radios censales 2022
 
+## 2026-12-15 · Navegación móvil
+
+El botón Atrás permite cerrar las fichas, el selector, las capas y la información del mapa sin salir de la página.
+
 ## 2026-12-13 · Mapa con D3 local
 
 La visualización usa D3 7.9.0 desde lib/. Se agregó una advertencia con reintento si falta la biblioteca y una URL absoluta para la imagen social.
