@@ -1,27 +1,11 @@
-# San Francisco · Radios censales 2022
+# San Francisco, Córdoba · Censo 2022
 
-[Abrir el proyecto](https://gsagarraga.github.io/mapa-sanfrancisco/) · [Más proyectos de Gonzalo Sagarraga](https://gsagarraga.github.io/)
+Explorá 111 indicadores de los 39 barrios y 121 radios censales de San Francisco, Córdoba. Compará zonas de la ciudad, cruzá dos indicadores o consultá el ranking por barrio.
 
-Mapa interactivo para explorar variables del Censo 2022 por radio censal en San Francisco, Córdoba.
+**[Abrir el mapa](https://gsagarraga.github.io/mapa-sanfrancisco/)**
 
-Seleccioná un radio, consultá su ficha y compará variables. En «Sobre los datos» encontrás información sobre el alcance del mapa.
+Elaboración propia con datos del Censo Nacional de Población, Hogares y Viviendas 2022 del INDEC. En «Sobre los datos» podés consultar cómo se construyeron los indicadores. [Licencia](LICENCIA.txt)
 
-## Vista local
+[![Mapa de San Francisco con indicadores del Censo 2022](docs/vista.webp)](https://gsagarraga.github.io/mapa-sanfrancisco/)
 
-Desde la raíz del repositorio, ejecutá `python -m http.server 8000 --bind 127.0.0.1` con Python 3 y abrí [la portada](http://127.0.0.1:8000/). En Windows también podés usar `py` en lugar de `python`. Algunos recursos externos pueden requerir conexión.
-
-## Mantenimiento
-
-- [Arquitectura y recorrido de los datos](ARCHITECTURE.md)
-- [Guía de cambios y pruebas](AGENTS.md)
-- [Contexto para Claude](CLAUDE.md)
-- [Historial](CHANGELOG.md) y [tareas propuestas](TODO.md)
-
-
-## Vista de escritorio
-
-[![Vista de San Francisco · Radios censales 2022](docs/vista.webp)](https://gsagarraga.github.io/mapa-sanfrancisco/)
-
-## Verificación local
-
-Ejecutá `python3 tests/sitio.py` desde la raíz antes de publicar. Requiere Python 3 y Node.js.
+[Gonzalo Sagarraga](https://gsagarraga.github.io/) · San Francisco, Córdoba, Argentina
